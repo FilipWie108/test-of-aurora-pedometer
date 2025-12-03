@@ -1,0 +1,5 @@
+{
+  "name": "Test of Aurora Pedometer",
+  "description": "A modern, mobile-first pedometer web application with a rainbow pastel design. It simulates step tracking, analyzes activity statistics, and offers motivational features to help users stay healthy and active.",
+  "requestFramePermissions": []
+}
